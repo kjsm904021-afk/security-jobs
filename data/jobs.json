@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:27:46+09:00",
+  "updated_at": "2026-11-29T08:38:30+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -14,7 +14,7 @@
     "인크루트": {
       "ok": true,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 2
+      "found": 1
     },
     "알바천국": {
       "ok": true,
@@ -239,21 +239,6 @@
       "new": true
     },
     {
-      "company": "케이티에스엔시",
-      "title": "KBS영일송신소 특수경비원 모집",
-      "location": "서울특별시 영등포구 서울특별시 영등포구 영등포동8가 영신로 220 KnK디지털타워 1804호 (영등포동8가)",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2026-11-30",
-      "posted": "2026-11-13",
-      "source": "인크루트",
-      "type": "특수경비",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130003782&src=etc*search",
-      "commute": "○",
-      "first_seen": "2026-11-13T19:54:46+09:00",
-      "new": false
-    },
-    {
       "company": "㈜삼구아이앤씨",
       "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
       "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
@@ -263,9 +248,9 @@
       "posted": "2026-10-02",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50102243?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=b786a11513d09c50711d6a1de4f097de",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50102243?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=7b2fe2c8f019f74a4d66ef7c80fa55f5",
       "commute": "○",
-      "first_seen": "2026-11-29T00:27:46+09:00",
+      "first_seen": "2026-11-29T08:38:30+09:00",
       "new": true
     },
     {
@@ -278,9 +263,9 @@
       "posted": "2026-10-02",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50102243?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=5cffca29fbf4dda570f0b6df12e2fad9",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50102243?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=52c2ad313d204432a4c6ceaf90643ddb",
       "commute": "○",
-      "first_seen": "2026-11-29T00:27:46+09:00",
+      "first_seen": "2026-11-29T08:38:30+09:00",
       "new": true
     },
     {
@@ -293,9 +278,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=b786a11513d09c50711d6a1de4f097de",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=7b2fe2c8f019f74a4d66ef7c80fa55f5",
       "commute": "○",
-      "first_seen": "2026-11-29T00:27:46+09:00",
+      "first_seen": "2026-11-29T08:38:30+09:00",
       "new": true
     },
     {
@@ -308,9 +293,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=5cffca29fbf4dda570f0b6df12e2fad9",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=52c2ad313d204432a4c6ceaf90643ddb",
       "commute": "○",
-      "first_seen": "2026-11-29T00:27:46+09:00",
+      "first_seen": "2026-11-29T08:38:30+09:00",
       "new": true
     },
     {
@@ -330,7 +315,7 @@
     },
     {
       "company": "회사명 확인",
-      "title": "(주)농협파트너스 채용정보 : [농협 울산유통센터]하나로마트 보안업무 직원 모집(12/5일 입사) - 알바천국",
+      "title": "(주) 프로에스콤 채용정보 : [경비원신임교육이수자] 중앙일보 보안사원 채용 - 알바천국",
       "location": "근무지 확인",
       "shift": "주간",
       "salary": "공고 확인",
@@ -338,9 +323,24 @@
       "posted": "",
       "source": "알바천국",
       "type": "CCTV/통합관제",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148418548&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148434353&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-11-28T12:18:29+09:00",
+      "first_seen": "2026-11-29T00:27:46+09:00",
+      "new": true
+    },
+    {
+      "company": "회사명 확인",
+      "title": "(주)두잉피플플러스 채용정보 : 이마트 세종점 보안 사원 모집 - 알바천국",
+      "location": "근무지 확인",
+      "shift": "야간",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148435633&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-11-29T00:27:46+09:00",
       "new": true
     },
     {
@@ -360,51 +360,6 @@
     },
     {
       "company": "회사명 확인",
-      "title": "(주) 프로에스콤 채용정보 : [경비원신임교육이수자] 중앙일보 보안사원 채용 - 알바천국",
-      "location": "근무지 확인",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148434353&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-11-29T00:27:46+09:00",
-      "new": true
-    },
-    {
-      "company": "회사명 확인",
-      "title": "신우산업관리 채용정보 : 롯데백화점 잠실점 보안사원 모집 - 알바천국",
-      "location": "근무지 확인",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148414224&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-11-28T12:18:29+09:00",
-      "new": true
-    },
-    {
-      "company": "회사명 확인",
-      "title": "(주)두잉피플플러스 채용정보 : 이마트 세종점 보안 사원 모집 - 알바천국",
-      "location": "근무지 확인",
-      "shift": "야간",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "",
-      "source": "알바천국",
-      "type": "특수경비",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148435633&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-11-29T00:27:46+09:00",
-      "new": true
-    },
-    {
-      "company": "회사명 확인",
       "title": "메리트컨설팅 주식회사 채용정보 : 이마트 창원점 보안파트 근무자 모집 - 알바천국",
       "location": "근무지 확인",
       "shift": "주간",
@@ -414,21 +369,6 @@
       "source": "알바천국",
       "type": "경호",
       "url": "https://www.alba.co.kr/job/Detail?adid=148435427&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-11-29T00:27:46+09:00",
-      "new": true
-    },
-    {
-      "company": "회사명 확인",
-      "title": "주식회사 세진쉴더스 채용정보 : 범죄예방 모집(순찰 및 CCTV관제 경비원신임교육 이수필수입니다) - 알바천국",
-      "location": "근무지 확인",
-      "shift": "격일",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "",
-      "source": "알바천국",
-      "type": "CCTV/통합관제",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148435249&listmenucd=SEARCH",
       "commute": "○",
       "first_seen": "2026-11-29T00:27:46+09:00",
       "new": true
@@ -447,6 +387,36 @@
       "commute": "○",
       "first_seen": "2026-11-25T17:26:53+09:00",
       "new": false
+    },
+    {
+      "company": "회사명 확인",
+      "title": "(주)농협파트너스 채용정보 : [농협 울산유통센터]하나로마트 보안업무 직원 모집(12/5일 입사) - 알바천국",
+      "location": "근무지 확인",
+      "shift": "주간",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "",
+      "source": "알바천국",
+      "type": "CCTV/통합관제",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148418548&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-11-28T12:18:29+09:00",
+      "new": true
+    },
+    {
+      "company": "회사명 확인",
+      "title": "주식회사 세진쉴더스 채용정보 : 범죄예방 모집(순찰 및 CCTV관제 경비원신임교육 이수필수입니다) - 알바천국",
+      "location": "근무지 확인",
+      "shift": "야간",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "",
+      "source": "알바천국",
+      "type": "CCTV/통합관제",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148435249&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-11-29T00:27:46+09:00",
+      "new": true
     },
     {
       "company": "회사명 확인",
@@ -533,9 +503,24 @@
       "posted": "2026-10-30",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50269068?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=b786a11513d09c50711d6a1de4f097de",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50269068?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=7b2fe2c8f019f74a4d66ef7c80fa55f5",
       "commute": "△",
-      "first_seen": "2026-11-29T00:27:46+09:00",
+      "first_seen": "2026-11-29T08:38:30+09:00",
+      "new": true
+    },
+    {
+      "company": "(주)프로에스콤",
+      "title": "[롯데면세점 인천공항점/월270만-식대별도(약20만)] 보안사원 채용",
+      "location": "인천 중구 공항로 271 (인천국제공항역) 인천국제공항 T1, T2 내 롯데면세점",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2026-12-02",
+      "posted": "2026-11-12",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148125210&listmenucd=SEARCH",
+      "commute": "△",
+      "first_seen": "2026-11-29T08:38:30+09:00",
       "new": true
     },
     {
@@ -548,9 +533,9 @@
       "posted": "2026-11-19",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399731?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=b786a11513d09c50711d6a1de4f097de",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399731?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=7b2fe2c8f019f74a4d66ef7c80fa55f5",
       "commute": "△",
-      "first_seen": "2026-11-29T00:27:46+09:00",
+      "first_seen": "2026-11-29T08:38:30+09:00",
       "new": true
     },
     {
