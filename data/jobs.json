@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-03T00:05:26+09:00",
+  "updated_at": "2026-12-04T02:15:40+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
       "message": "",
-      "found": 6
+      "found": 5
     },
     "사람인": {
       "ok": false,
-      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
+      "message": "",
       "found": 0
     },
     "인크루트": {
@@ -38,9 +38,9 @@
       "posted": "2026-11-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=7f4e52fdcda776e24159788b6e2cd8d6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=25293defeede1de934714c26501f055f",
       "commute": "◎",
-      "first_seen": "2026-12-03T00:05:26+09:00",
+      "first_seen": "2026-12-04T02:15:40+09:00",
       "new": true
     },
     {
@@ -53,9 +53,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=7f4e52fdcda776e24159788b6e2cd8d6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=25293defeede1de934714c26501f055f",
       "commute": "◎",
-      "first_seen": "2026-12-03T00:05:26+09:00",
+      "first_seen": "2026-12-04T02:15:40+09:00",
       "new": true
     },
     {
@@ -89,21 +89,6 @@
       "new": false
     },
     {
-      "company": "한솔에스앤제이(주)",
-      "title": "강서사업부 호송경비 직원채용합니다.",
-      "location": "서울 양천구 남부순환로88길 5-3 (신정주차빌딩) 1층",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "2026-12-13",
-      "posted": "2026-11-30",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148463803&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-01T07:29:06+09:00",
-      "new": true
-    },
-    {
       "company": "한국산업은행",
       "title": "한국산업은행 전문직원(보안 및 비상대비) 채용공고",
       "location": "서울 영등포구 은행로 14 (여의도동, 한국산업은행) 인사부",
@@ -113,9 +98,24 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=2&sc=630&traceId=795605e2658a3cc1deffd3fea554cf5d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=d53abcaae1150610d02f23253fadf85a",
       "commute": "○",
-      "first_seen": "2026-12-03T00:05:26+09:00",
+      "first_seen": "2026-12-04T02:15:40+09:00",
+      "new": true
+    },
+    {
+      "company": "주식회사 제이더블유트랜스로지스",
+      "title": "[급구] 식품식자재배송/야간근무/주5일제/487만원+a",
+      "location": "경기 부천시 소사구 송내대로 31 (센터권역)",
+      "shift": "야간",
+      "salary": "공고 확인",
+      "deadline": "2026-12-21",
+      "posted": "2026-12-02",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148488077&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-12-04T02:15:40+09:00",
       "new": true
     },
     {
@@ -128,9 +128,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=7f4e52fdcda776e24159788b6e2cd8d6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=25293defeede1de934714c26501f055f",
       "commute": "○",
-      "first_seen": "2026-12-03T00:05:26+09:00",
+      "first_seen": "2026-12-04T02:15:40+09:00",
       "new": true
     },
     {
@@ -143,24 +143,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=cf2ac52a1b0858b7932a44d0e0ac796f",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=2eb74186f53c4efc4820303dba227a42",
       "commute": "○",
-      "first_seen": "2026-12-03T00:05:26+09:00",
-      "new": true
-    },
-    {
-      "company": "㈜조은시스템",
-      "title": "[인천공항] 아틀라스(AATS) 특수경비원 채용(경력자 우대)",
-      "location": "인천 영종구 공항로 272 (운서동, 인천공항) 아틀라스(AATS) 정비고",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2026-12-19",
-      "posted": "2026-11-19",
-      "source": "잡코리아",
-      "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399731?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=7f4e52fdcda776e24159788b6e2cd8d6",
-      "commute": "△",
-      "first_seen": "2026-12-03T00:05:26+09:00",
+      "first_seen": "2026-12-04T02:15:40+09:00",
       "new": true
     }
   ]
