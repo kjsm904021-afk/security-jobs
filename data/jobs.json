@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:15:40+09:00",
+  "updated_at": "2026-12-04T18:38:55+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -12,14 +12,14 @@
       "found": 0
     },
     "인크루트": {
-      "ok": false,
+      "ok": true,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 0
+      "found": 2
     },
     "알바천국": {
       "ok": true,
       "message": "",
-      "found": 3
+      "found": 4
     },
     "알바몬": {
       "ok": false,
@@ -38,9 +38,9 @@
       "posted": "2026-11-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=25293defeede1de934714c26501f055f",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=1f0dbec02a7849bc5ff4384aad03cc1b",
       "commute": "◎",
-      "first_seen": "2026-12-04T02:15:40+09:00",
+      "first_seen": "2026-12-04T18:38:55+09:00",
       "new": true
     },
     {
@@ -53,9 +53,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=25293defeede1de934714c26501f055f",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=1f0dbec02a7849bc5ff4384aad03cc1b",
       "commute": "◎",
-      "first_seen": "2026-12-04T02:15:40+09:00",
+      "first_seen": "2026-12-04T18:38:55+09:00",
       "new": true
     },
     {
@@ -98,24 +98,39 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=d53abcaae1150610d02f23253fadf85a",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=7481d5f9c18cc5b85962ee5bd1711376",
       "commute": "○",
-      "first_seen": "2026-12-04T02:15:40+09:00",
+      "first_seen": "2026-12-04T18:38:55+09:00",
+      "new": true
+    },
+    {
+      "company": "에이원",
+      "title": "인천 대우로지스틱스 특수경비원 모집합니다.",
+      "location": "전남광주통합특별시 광양시 전남광주통합특별시 광양시 광양읍 예구길 64 (주)에이원",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2026-12-18",
+      "posted": "2026-12-04",
+      "source": "인크루트",
+      "type": "특수경비",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040002872&src=etc*search",
+      "commute": "○",
+      "first_seen": "2026-12-04T18:38:55+09:00",
       "new": true
     },
     {
       "company": "주식회사 제이더블유트랜스로지스",
       "title": "[급구] 식품식자재배송/야간근무/주5일제/487만원+a",
-      "location": "경기 부천시 소사구 송내대로 31 (센터권역)",
+      "location": "서울 구로구 경인로 218 (센터권역)",
       "shift": "야간",
       "salary": "공고 확인",
       "deadline": "2026-12-21",
       "posted": "2026-12-02",
       "source": "알바천국",
       "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148488077&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148488303&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-12-04T02:15:40+09:00",
+      "first_seen": "2026-12-04T18:38:55+09:00",
       "new": true
     },
     {
@@ -128,9 +143,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=25293defeede1de934714c26501f055f",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=1f0dbec02a7849bc5ff4384aad03cc1b",
       "commute": "○",
-      "first_seen": "2026-12-04T02:15:40+09:00",
+      "first_seen": "2026-12-04T18:38:55+09:00",
       "new": true
     },
     {
@@ -143,9 +158,39 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=2eb74186f53c4efc4820303dba227a42",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=b0638bedb580b63dce3555b136060730",
       "commute": "○",
-      "first_seen": "2026-12-04T02:15:40+09:00",
+      "first_seen": "2026-12-04T18:38:55+09:00",
+      "new": true
+    },
+    {
+      "company": "(주)농협파트너스",
+      "title": "농협은행 김포시지부 경비원 모집",
+      "location": "경기 김포시 사우중로 31 (농협김포시지부) 농협은행 김포시지부",
+      "shift": "09:00~18:00 / 09:00 - 18:00",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "2026-12-03",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148520969&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-12-04T18:38:55+09:00",
+      "new": true
+    },
+    {
+      "company": "고암",
+      "title": "경비",
+      "location": "서울특별시 영등포구 서울특별시 영등포구 당산동6가 당산로47길 19 고암빌딩 (당산동6가)",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "2026-12-04",
+      "source": "인크루트",
+      "type": "보안/경비",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001242&src=etc*search",
+      "commute": "○",
+      "first_seen": "2026-12-04T18:38:55+09:00",
       "new": true
     }
   ]
