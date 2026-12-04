@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:38:55+09:00",
+  "updated_at": "2026-12-05T05:46:10+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -29,6 +29,21 @@
   },
   "jobs": [
     {
+      "company": "주식회사 케이제이엠",
+      "title": "케이터링센터 내 특수경비요원 남.여 채용(보안검색 및 차량검문검색)",
+      "location": "부산 강서구 평강로 374 티웨이 부산물류센터",
+      "shift": "교대",
+      "salary": "공고 확인",
+      "deadline": "2026-12-09",
+      "posted": "2026-11-26",
+      "source": "알바천국",
+      "type": "특수경비",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148397795&listmenucd=SEARCH",
+      "commute": "◎",
+      "first_seen": "2026-12-05T05:46:10+09:00",
+      "new": true
+    },
+    {
       "company": "㈜조은시스템",
       "title": "[김해공항/대한항공 테크센터] 특수경비원 모집",
       "location": "부산 강서구 테크센터로 55 (대저2동) 대한항공 테크센터",
@@ -38,9 +53,9 @@
       "posted": "2026-11-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=1f0dbec02a7849bc5ff4384aad03cc1b",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=65d1220194279e5bd3773b2228395335",
       "commute": "◎",
-      "first_seen": "2026-12-04T18:38:55+09:00",
+      "first_seen": "2026-12-05T05:46:10+09:00",
       "new": true
     },
     {
@@ -53,9 +68,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=1f0dbec02a7849bc5ff4384aad03cc1b",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=65d1220194279e5bd3773b2228395335",
       "commute": "◎",
-      "first_seen": "2026-12-04T18:38:55+09:00",
+      "first_seen": "2026-12-05T05:46:10+09:00",
       "new": true
     },
     {
@@ -74,21 +89,6 @@
       "new": false
     },
     {
-      "company": "유진종합물류",
-      "title": "[임대기사모집] 대형 간선 맞춤배차 /경비 회사 선결제/ 중장거리 운행",
-      "location": "서울 강서구 양천로 547 1309호",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-11-18",
-      "source": "알바천국",
-      "type": "보안/경비",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148225632&listmenucd=SEARCH",
-      "commute": "◎",
-      "first_seen": "2026-11-18T09:56:26+09:00",
-      "new": false
-    },
-    {
       "company": "한국산업은행",
       "title": "한국산업은행 전문직원(보안 및 비상대비) 채용공고",
       "location": "서울 영등포구 은행로 14 (여의도동, 한국산업은행) 인사부",
@@ -98,9 +98,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=7481d5f9c18cc5b85962ee5bd1711376",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=3fc09ea35243de5ce772ac230a67d97c",
       "commute": "○",
-      "first_seen": "2026-12-04T18:38:55+09:00",
+      "first_seen": "2026-12-05T05:46:10+09:00",
       "new": true
     },
     {
@@ -119,18 +119,33 @@
       "new": true
     },
     {
-      "company": "주식회사 제이더블유트랜스로지스",
-      "title": "[급구] 식품식자재배송/야간근무/주5일제/487만원+a",
-      "location": "서울 구로구 경인로 218 (센터권역)",
-      "shift": "야간",
+      "company": "(주)프로에스콤",
+      "title": "월260-323만/ [여의도 현대백화점] 보안사원 채용/ 주간 우선채용",
+      "location": "서울 영등포구 여의대로 108 (파크원)",
+      "shift": "주간",
       "salary": "공고 확인",
-      "deadline": "2026-12-21",
-      "posted": "2026-12-02",
+      "deadline": "2026-12-24",
+      "posted": "2026-12-04",
       "source": "알바천국",
       "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148488303&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148544183&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-12-04T18:38:55+09:00",
+      "first_seen": "2026-12-05T05:46:10+09:00",
+      "new": true
+    },
+    {
+      "company": "(주)프로에스콤",
+      "title": "월260-323만/ [여의도 현대백화점] 보안사원 채용/ 주간 우선채용",
+      "location": "서울 영등포구 여의대로 108 (파크원)",
+      "shift": "주간",
+      "salary": "공고 확인",
+      "deadline": "2026-12-24",
+      "posted": "2026-12-04",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148545389&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-12-05T05:46:10+09:00",
       "new": true
     },
     {
@@ -143,9 +158,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=1f0dbec02a7849bc5ff4384aad03cc1b",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=65d1220194279e5bd3773b2228395335",
       "commute": "○",
-      "first_seen": "2026-12-04T18:38:55+09:00",
+      "first_seen": "2026-12-05T05:46:10+09:00",
       "new": true
     },
     {
@@ -158,24 +173,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=b0638bedb580b63dce3555b136060730",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=46a06d48da319f0b819c6ad85f411802",
       "commute": "○",
-      "first_seen": "2026-12-04T18:38:55+09:00",
-      "new": true
-    },
-    {
-      "company": "(주)농협파트너스",
-      "title": "농협은행 김포시지부 경비원 모집",
-      "location": "경기 김포시 사우중로 31 (농협김포시지부) 농협은행 김포시지부",
-      "shift": "09:00~18:00 / 09:00 - 18:00",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-03",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148520969&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-04T18:38:55+09:00",
+      "first_seen": "2026-12-05T05:46:10+09:00",
       "new": true
     },
     {
