@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T11:18:56+09:00",
+  "updated_at": "2026-12-06T20:48:33+09:00",
   "source_status": {
     "잡코리아": {
-      "ok": false,
-      "message": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded w",
-      "found": 0
+      "ok": true,
+      "message": "",
+      "found": 6
     },
     "사람인": {
       "ok": false,
@@ -19,7 +19,7 @@
     "알바천국": {
       "ok": true,
       "message": "",
-      "found": 4
+      "found": 3
     },
     "알바몬": {
       "ok": false,
@@ -53,9 +53,9 @@
       "posted": "2026-11-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=bc332ff38da994e83e87c486fac8ee35",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=27c9a194c9f097e1b3307bfea65e0e0f",
       "commute": "◎",
-      "first_seen": "2026-12-06T05:25:42+09:00",
+      "first_seen": "2026-12-06T20:48:33+09:00",
       "new": true
     },
     {
@@ -68,9 +68,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=bc332ff38da994e83e87c486fac8ee35",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=27c9a194c9f097e1b3307bfea65e0e0f",
       "commute": "◎",
-      "first_seen": "2026-12-06T05:25:42+09:00",
+      "first_seen": "2026-12-06T20:48:33+09:00",
       "new": true
     },
     {
@@ -134,21 +134,6 @@
       "new": true
     },
     {
-      "company": "회사명 확인",
-      "title": "한국금융안전(주) 채용정보 : 은행 물류 및 현금 수송 보조원 구함 - 알바천국",
-      "location": "근무지 확인",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148415042&listmenucd=SEARCH",
-      "commute": "◎",
-      "first_seen": "2026-12-06T11:18:56+09:00",
-      "new": true
-    },
-    {
       "company": "한국산업은행",
       "title": "한국산업은행 전문직원(보안 및 비상대비) 채용공고",
       "location": "서울 영등포구 은행로 14 (여의도동, 한국산업은행) 인사부",
@@ -158,9 +143,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=ded4f86ad3e2167be9515e6aa0c56be5",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=2feb384406f741b306b447c5af95d7ea",
       "commute": "○",
-      "first_seen": "2026-12-06T05:25:42+09:00",
+      "first_seen": "2026-12-06T20:48:33+09:00",
       "new": true
     },
     {
@@ -176,7 +161,7 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040002872&src=etc*search",
       "commute": "○",
       "first_seen": "2026-12-04T18:38:55+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "㈜삼구아이앤씨",
@@ -188,9 +173,9 @@
       "posted": "2026-10-30",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=bc332ff38da994e83e87c486fac8ee35",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=27c9a194c9f097e1b3307bfea65e0e0f",
       "commute": "○",
-      "first_seen": "2026-12-06T05:25:42+09:00",
+      "first_seen": "2026-12-06T20:48:33+09:00",
       "new": true
     },
     {
@@ -203,9 +188,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=bc332ff38da994e83e87c486fac8ee35",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=27c9a194c9f097e1b3307bfea65e0e0f",
       "commute": "○",
-      "first_seen": "2026-12-06T05:25:42+09:00",
+      "first_seen": "2026-12-06T20:48:33+09:00",
       "new": true
     },
     {
@@ -218,9 +203,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=0a58a3adceb35b87c77fd543ae8c92fb",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=67f9e84406d49164a015e66739032dd0",
       "commute": "○",
-      "first_seen": "2026-12-06T05:25:42+09:00",
+      "first_seen": "2026-12-06T20:48:33+09:00",
       "new": true
     },
     {
@@ -236,7 +221,7 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001242&src=etc*search",
       "commute": "○",
       "first_seen": "2026-12-04T18:38:55+09:00",
-      "new": true
+      "new": false
     }
   ]
 }
