@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:31:06+09:00",
+  "updated_at": "2026-12-07T22:14:40+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -8,13 +8,13 @@
     },
     "사람인": {
       "ok": false,
-      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
+      "message": "",
       "found": 0
     },
     "인크루트": {
       "ok": true,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 3
+      "found": 4
     },
     "알바천국": {
       "ok": true,
@@ -53,9 +53,9 @@
       "posted": "2026-11-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=a27f4f05201cf5c14888c58c4f131139",
       "commute": "◎",
-      "first_seen": "2026-12-07T11:31:06+09:00",
+      "first_seen": "2026-12-07T22:14:40+09:00",
       "new": true
     },
     {
@@ -68,24 +68,24 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=a27f4f05201cf5c14888c58c4f131139",
       "commute": "◎",
-      "first_seen": "2026-12-07T11:31:06+09:00",
+      "first_seen": "2026-12-07T22:14:40+09:00",
       "new": true
     },
     {
-      "company": "(주)프로에스콤",
-      "title": "[인천 서해구,미추홀구/ 쿠팡 인천 BRF센터.45센터] 보안사원 채용",
-      "location": "인천 서구 북항로120번길 55 쿠팡 인천 BRF센터.45센터",
+      "company": "프로에스콤",
+      "title": "[인천 서해구/ 쿠팡 인천 KKR센터 /월271만] CCTV 보안관제 채용",
+      "location": "인천 서구 봉수대로 370 (인천 석남 혁신물류센터) 쿠팡 31센터",
       "shift": "3조2교대",
       "salary": "공고 확인",
-      "deadline": "2026-12-27",
+      "deadline": "2026-12-26",
       "posted": "2026-12-07",
       "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148581060&listmenucd=SEARCH",
+      "type": "CCTV/통합관제",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148571758&listmenucd=SEARCH",
       "commute": "◎",
-      "first_seen": "2026-12-07T05:27:12+09:00",
+      "first_seen": "2026-12-07T22:14:40+09:00",
       "new": true
     },
     {
@@ -101,6 +101,21 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040003373&src=etc*search",
       "commute": "◎",
       "first_seen": "2026-12-05T11:53:28+09:00",
+      "new": false
+    },
+    {
+      "company": "구암코퍼레이션",
+      "title": "경비원모집",
+      "location": "서울특별시 강서구 서울특별시 강서구 마곡서로 56 607호 (마곡동)",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "2026-12-04",
+      "source": "인크루트",
+      "type": "보안/경비",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040002897&src=etc*search",
+      "commute": "◎",
+      "first_seen": "2026-12-07T22:14:40+09:00",
       "new": true
     },
     {
@@ -134,18 +149,18 @@
       "new": true
     },
     {
-      "company": "회사명 확인",
-      "title": "한국금융안전(주) 채용정보 : 은행 물류 및 현금 수송 보조원 구함 - 알바천국",
-      "location": "근무지 확인",
-      "shift": "교대",
+      "company": "주식회사 제이더블유트랜스로지스",
+      "title": "[급구] 490+a/생활물류 수거배송/야간근무/단순수거",
+      "location": "인천 남동구 구월로 320-1 (센터권역)",
+      "shift": "야간",
       "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "",
+      "deadline": "2026-12-14",
+      "posted": "2026-11-25",
       "source": "알바천국",
-      "type": "CCTV/통합관제",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148415042&listmenucd=SEARCH",
-      "commute": "◎",
-      "first_seen": "2026-12-07T11:31:06+09:00",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148366079&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-12-07T22:14:40+09:00",
       "new": true
     },
     {
@@ -158,9 +173,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=65afbc166bc3e17782f6fc8b115a4c10",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=19a005070f7ff606635ab2404371f0fc",
       "commute": "○",
-      "first_seen": "2026-12-07T11:31:06+09:00",
+      "first_seen": "2026-12-07T22:14:40+09:00",
       "new": true
     },
     {
@@ -180,47 +195,47 @@
     },
     {
       "company": "㈜삼구아이앤씨",
+      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
+      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2027-11-08",
+      "posted": "2026-11-09",
+      "source": "잡코리아",
+      "type": "특수경비",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=a27f4f05201cf5c14888c58c4f131139",
+      "commute": "○",
+      "first_seen": "2026-12-07T22:14:40+09:00",
+      "new": true
+    },
+    {
+      "company": "㈜삼구아이앤씨",
+      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
+      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2027-11-08",
+      "posted": "2026-11-09",
+      "source": "잡코리아",
+      "type": "특수경비",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=cd4bae620a0ac220d74c8afb9610a5ee",
+      "commute": "○",
+      "first_seen": "2026-12-07T22:14:40+09:00",
+      "new": true
+    },
+    {
+      "company": "㈜삼구아이앤씨",
       "title": "(주)삼구아이앤씨 S-OIL 인천저유소 특수경비대원 모집",
       "location": "인천광역시 중구 연안부두로 153 (항동7가) 인천저유소",
       "shift": "공고 확인",
       "salary": "공고 확인",
-      "deadline": "2027-10-29",
-      "posted": "2026-10-30",
+      "deadline": "2027-12-06",
+      "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=a27f4f05201cf5c14888c58c4f131139",
       "commute": "○",
-      "first_seen": "2026-12-07T11:31:06+09:00",
-      "new": true
-    },
-    {
-      "company": "㈜삼구아이앤씨",
-      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
-      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2027-11-08",
-      "posted": "2026-11-09",
-      "source": "잡코리아",
-      "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
-      "commute": "○",
-      "first_seen": "2026-12-07T11:31:06+09:00",
-      "new": true
-    },
-    {
-      "company": "㈜삼구아이앤씨",
-      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
-      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2027-11-08",
-      "posted": "2026-11-09",
-      "source": "잡코리아",
-      "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=0b3d606873fd0b8937c5316d10798571",
-      "commute": "○",
-      "first_seen": "2026-12-07T11:31:06+09:00",
+      "first_seen": "2026-12-07T22:14:40+09:00",
       "new": true
     },
     {
