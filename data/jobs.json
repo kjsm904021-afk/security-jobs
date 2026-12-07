@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:27:12+09:00",
+  "updated_at": "2026-12-07T11:31:06+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -8,13 +8,13 @@
     },
     "사람인": {
       "ok": false,
-      "message": "",
+      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
       "found": 0
     },
     "인크루트": {
       "ok": true,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 2
+      "found": 3
     },
     "알바천국": {
       "ok": true,
@@ -41,7 +41,7 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148397795&listmenucd=SEARCH",
       "commute": "◎",
       "first_seen": "2026-12-05T05:46:10+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "㈜조은시스템",
@@ -53,9 +53,9 @@
       "posted": "2026-11-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=a92e7e51cb456ceade697a779221e055",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379053?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
       "commute": "◎",
-      "first_seen": "2026-12-07T05:27:12+09:00",
+      "first_seen": "2026-12-07T11:31:06+09:00",
       "new": true
     },
     {
@@ -68,24 +68,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=a92e7e51cb456ceade697a779221e055",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
       "commute": "◎",
-      "first_seen": "2026-12-07T05:27:12+09:00",
-      "new": true
-    },
-    {
-      "company": "(주)프로에스콤",
-      "title": "[인천 서해구/ 쿠팡 인천 KKR센터 /월271만] CCTV 보안관제 채용",
-      "location": "인천 서구 봉수대로 370 (인천 석남 혁신물류센터) 쿠팡 31센터",
-      "shift": "3조2교대",
-      "salary": "공고 확인",
-      "deadline": "2026-12-26",
-      "posted": "2026-12-07",
-      "source": "알바천국",
-      "type": "CCTV/통합관제",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148581061&listmenucd=SEARCH",
-      "commute": "◎",
-      "first_seen": "2026-12-07T05:27:12+09:00",
+      "first_seen": "2026-12-07T11:31:06+09:00",
       "new": true
     },
     {
@@ -150,17 +135,17 @@
     },
     {
       "company": "회사명 확인",
-      "title": "주식회사 세진쉴더스 채용정보 : 범죄예방 모집(순찰 및 CCTV관제 경비원신임교육 이수필수입니다) - 알바천국",
+      "title": "한국금융안전(주) 채용정보 : 은행 물류 및 현금 수송 보조원 구함 - 알바천국",
       "location": "근무지 확인",
-      "shift": "주간",
+      "shift": "교대",
       "salary": "공고 확인",
       "deadline": "공고 확인",
       "posted": "",
       "source": "알바천국",
       "type": "CCTV/통합관제",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148579845&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148415042&listmenucd=SEARCH",
       "commute": "◎",
-      "first_seen": "2026-12-07T05:27:12+09:00",
+      "first_seen": "2026-12-07T11:31:06+09:00",
       "new": true
     },
     {
@@ -173,9 +158,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=29d93fddc7a6e0f6415a70746be6b26e",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=1&sc=630&traceId=65afbc166bc3e17782f6fc8b115a4c10",
       "commute": "○",
-      "first_seen": "2026-12-07T05:27:12+09:00",
+      "first_seen": "2026-12-07T11:31:06+09:00",
       "new": true
     },
     {
@@ -203,9 +188,9 @@
       "posted": "2026-10-30",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=a92e7e51cb456ceade697a779221e055",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
       "commute": "○",
-      "first_seen": "2026-12-07T05:27:12+09:00",
+      "first_seen": "2026-12-07T11:31:06+09:00",
       "new": true
     },
     {
@@ -218,9 +203,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=a92e7e51cb456ceade697a779221e055",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=d171f5de1a498c6db6f23c0cdb5687c5",
       "commute": "○",
-      "first_seen": "2026-12-07T05:27:12+09:00",
+      "first_seen": "2026-12-07T11:31:06+09:00",
       "new": true
     },
     {
@@ -233,7 +218,37 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=52082806e71c02769e0ddd2893958a5a",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=0b3d606873fd0b8937c5316d10798571",
+      "commute": "○",
+      "first_seen": "2026-12-07T11:31:06+09:00",
+      "new": true
+    },
+    {
+      "company": "고암",
+      "title": "경비",
+      "location": "서울특별시 영등포구 서울특별시 영등포구 당산동6가 당산로47길 19 고암빌딩 (당산동6가)",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "2026-12-04",
+      "source": "인크루트",
+      "type": "보안/경비",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001242&src=etc*search",
+      "commute": "○",
+      "first_seen": "2026-12-07T11:31:06+09:00",
+      "new": true
+    },
+    {
+      "company": "회사명 확인",
+      "title": "주식회사 세진쉴더스 채용정보 : 범죄예방 모집(순찰 및 CCTV관제 경비원신임교육 이수필수입니다) - 알바천국",
+      "location": "근무지 확인",
+      "shift": "주간",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "",
+      "source": "알바천국",
+      "type": "CCTV/통합관제",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148579845&listmenucd=SEARCH",
       "commute": "○",
       "first_seen": "2026-12-07T05:27:12+09:00",
       "new": true
