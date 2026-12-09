@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:45:55+09:00",
+  "updated_at": "2026-12-10T05:50:04+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -17,9 +17,9 @@
       "found": 3
     },
     "알바천국": {
-      "ok": true,
+      "ok": false,
       "message": "",
-      "found": 2
+      "found": 0
     },
     "알바몬": {
       "ok": false,
@@ -28,21 +28,6 @@
     }
   },
   "jobs": [
-    {
-      "company": "주식회사 케이제이엠",
-      "title": "케이터링센터 내 특수경비요원 남.여 채용(보안검색 및 차량검문검색)",
-      "location": "부산 강서구 평강로 374 티웨이 부산물류센터",
-      "shift": "교대",
-      "salary": "공고 확인",
-      "deadline": "2026-12-09",
-      "posted": "2026-11-26",
-      "source": "알바천국",
-      "type": "특수경비",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148397795&listmenucd=SEARCH",
-      "commute": "◎",
-      "first_seen": "2026-12-05T05:46:10+09:00",
-      "new": false
-    },
     {
       "company": "㈜아스타아이비에스",
       "title": "서울 메트로9호선 차량기지 특수경비대원 모집(조장, 조원)",
@@ -53,9 +38,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=7baf528062cf032d35b3f29b0b4f4b32",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=bae5ec91ebcf98169312192e44bd1b8c",
       "commute": "◎",
-      "first_seen": "2026-12-09T12:45:55+09:00",
+      "first_seen": "2026-12-10T05:50:04+09:00",
       "new": true
     },
     {
@@ -71,7 +56,7 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040002897&src=etc*search",
       "commute": "◎",
       "first_seen": "2026-12-07T22:14:40+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "한국산업은행",
@@ -83,9 +68,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=2&sc=630&traceId=82d0718d8a308bab985d3996e8e790b2",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=2&sc=630&traceId=5cb1a7515ad3a3d3b72c024a75d0dec0",
       "commute": "○",
-      "first_seen": "2026-12-09T12:45:55+09:00",
+      "first_seen": "2026-12-10T05:50:04+09:00",
       "new": true
     },
     {
@@ -113,9 +98,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=7baf528062cf032d35b3f29b0b4f4b32",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=bae5ec91ebcf98169312192e44bd1b8c",
       "commute": "○",
-      "first_seen": "2026-12-09T12:45:55+09:00",
+      "first_seen": "2026-12-10T05:50:04+09:00",
       "new": true
     },
     {
@@ -128,9 +113,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=1a4e653d5508a00f5459e462cfedb51e",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=097650d41040f5588842fe9aeeddddf1",
       "commute": "○",
-      "first_seen": "2026-12-09T12:45:55+09:00",
+      "first_seen": "2026-12-10T05:50:04+09:00",
       "new": true
     },
     {
@@ -173,9 +158,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=1a4e653d5508a00f5459e462cfedb51e",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=097650d41040f5588842fe9aeeddddf1",
       "commute": "△",
-      "first_seen": "2026-12-09T12:45:55+09:00",
+      "first_seen": "2026-12-10T05:50:04+09:00",
       "new": true
     }
   ]
