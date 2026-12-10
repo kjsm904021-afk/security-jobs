@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:50:04+09:00",
+  "updated_at": "2026-12-10T18:31:30+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -17,9 +17,9 @@
       "found": 3
     },
     "알바천국": {
-      "ok": false,
+      "ok": true,
       "message": "",
-      "found": 0
+      "found": 4
     },
     "알바몬": {
       "ok": false,
@@ -28,6 +28,21 @@
     }
   },
   "jobs": [
+    {
+      "company": "주식회사 제이더블유트랜스로지스",
+      "title": "[급구] 식품식자재배송/야간근무/주5일제/487만원+a",
+      "location": "서울 강서구 양천로 73 (센터권역)",
+      "shift": "야간",
+      "salary": "공고 확인",
+      "deadline": "2026-12-23",
+      "posted": "2026-12-04",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148532048&listmenucd=SEARCH",
+      "commute": "◎",
+      "first_seen": "2026-12-10T18:31:30+09:00",
+      "new": true
+    },
     {
       "company": "㈜아스타아이비에스",
       "title": "서울 메트로9호선 차량기지 특수경비대원 모집(조장, 조원)",
@@ -38,9 +53,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=bae5ec91ebcf98169312192e44bd1b8c",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=f01a1a0c01c0ec7850df69526c4752ce",
       "commute": "◎",
-      "first_seen": "2026-12-10T05:50:04+09:00",
+      "first_seen": "2026-12-10T18:31:30+09:00",
       "new": true
     },
     {
@@ -59,6 +74,21 @@
       "new": false
     },
     {
+      "company": "회사명 확인",
+      "title": "한국금융안전(주) 채용정보 : 은행 물류 및 현금 수송 보조원 구함 - 알바천국",
+      "location": "근무지 확인",
+      "shift": "교대",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148415042&listmenucd=SEARCH",
+      "commute": "◎",
+      "first_seen": "2026-12-10T18:31:30+09:00",
+      "new": true
+    },
+    {
       "company": "한국산업은행",
       "title": "한국산업은행 전문직원(보안 및 비상대비) 채용공고",
       "location": "서울 영등포구 은행로 14 (여의도동, 한국산업은행) 인사부",
@@ -68,9 +98,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=2&sc=630&traceId=5cb1a7515ad3a3d3b72c024a75d0dec0",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=2&sc=630&traceId=a8b5d3e17e67990f075479d05656ae79",
       "commute": "○",
-      "first_seen": "2026-12-10T05:50:04+09:00",
+      "first_seen": "2026-12-10T18:31:30+09:00",
       "new": true
     },
     {
@@ -98,9 +128,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=bae5ec91ebcf98169312192e44bd1b8c",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=f01a1a0c01c0ec7850df69526c4752ce",
       "commute": "○",
-      "first_seen": "2026-12-10T05:50:04+09:00",
+      "first_seen": "2026-12-10T18:31:30+09:00",
       "new": true
     },
     {
@@ -113,9 +143,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=097650d41040f5588842fe9aeeddddf1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=6406b62f6f6ccb6c72b11f69d9d1d9bd",
       "commute": "○",
-      "first_seen": "2026-12-10T05:50:04+09:00",
+      "first_seen": "2026-12-10T18:31:30+09:00",
       "new": true
     },
     {
@@ -149,6 +179,21 @@
       "new": true
     },
     {
+      "company": "(주)프로에스콤",
+      "title": "26 12 14월 일자리수요데이 현장면접 인천공항 화물터미널 특수경비요원 모집",
+      "location": "인천광역시 영종구 공항동로295번길 77-65 화물터미널",
+      "shift": "3조2교대",
+      "salary": "공고 확인",
+      "deadline": "2026-12-14",
+      "posted": "2026-12-03",
+      "source": "알바천국",
+      "type": "특수경비",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148515962&listmenucd=SEARCH",
+      "commute": "△",
+      "first_seen": "2026-12-10T18:31:30+09:00",
+      "new": true
+    },
+    {
       "company": "월드유니텍㈜",
       "title": "인천공항 UPS 화물터미널 특수경비원 채용",
       "location": "인천 중구 공항동로295번길 77-45 (운서동, 항공터미널비) UPS화물터미널",
@@ -158,9 +203,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=097650d41040f5588842fe9aeeddddf1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=6406b62f6f6ccb6c72b11f69d9d1d9bd",
       "commute": "△",
-      "first_seen": "2026-12-10T05:50:04+09:00",
+      "first_seen": "2026-12-10T18:31:30+09:00",
       "new": true
     }
   ]
