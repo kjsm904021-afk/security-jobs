@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:22:47+09:00",
+  "updated_at": "2026-12-12T23:44:27+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -41,7 +41,7 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148532048&listmenucd=SEARCH",
       "commute": "◎",
       "first_seen": "2026-12-10T18:31:30+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "㈜아스타아이비에스",
@@ -53,9 +53,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=f00aca38c92c4cbfa970660e51dfee4e",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=3ed6252fc3d40f6313b5f32e73001181",
       "commute": "◎",
-      "first_seen": "2026-12-12T08:22:47+09:00",
+      "first_seen": "2026-12-12T23:44:27+09:00",
       "new": true
     },
     {
@@ -86,7 +86,7 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148415042&listmenucd=SEARCH",
       "commute": "◎",
       "first_seen": "2026-12-10T18:31:30+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "한국산업은행",
@@ -98,9 +98,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=4&sc=630&traceId=f73f059c50f3bf0f7a05e431081eec05",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=5&sc=630&traceId=fd1ebbcba996e076fbde8aac30e572c4",
       "commute": "○",
-      "first_seen": "2026-12-12T08:22:47+09:00",
+      "first_seen": "2026-12-12T23:44:27+09:00",
       "new": true
     },
     {
@@ -113,9 +113,9 @@
       "posted": "2026-12-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512292?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=f00aca38c92c4cbfa970660e51dfee4e",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512292?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=3ed6252fc3d40f6313b5f32e73001181",
       "commute": "○",
-      "first_seen": "2026-12-12T08:22:47+09:00",
+      "first_seen": "2026-12-12T23:44:27+09:00",
       "new": true
     },
     {
@@ -158,9 +158,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=f00aca38c92c4cbfa970660e51dfee4e",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=3ed6252fc3d40f6313b5f32e73001181",
       "commute": "○",
-      "first_seen": "2026-12-12T08:22:47+09:00",
+      "first_seen": "2026-12-12T23:44:27+09:00",
       "new": true
     },
     {
@@ -173,9 +173,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=eb94eb81288ef6dc9ee2f0ce8160f1e6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=fc64c31e558cd175eb56e750b08c5235",
       "commute": "○",
-      "first_seen": "2026-12-12T08:22:47+09:00",
+      "first_seen": "2026-12-12T23:44:27+09:00",
       "new": true
     },
     {
@@ -203,9 +203,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=eb94eb81288ef6dc9ee2f0ce8160f1e6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=fc64c31e558cd175eb56e750b08c5235",
       "commute": "△",
-      "first_seen": "2026-12-12T08:22:47+09:00",
+      "first_seen": "2026-12-12T23:44:27+09:00",
       "new": true
     }
   ]
