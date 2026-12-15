@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14T22:58:16+09:00",
+  "updated_at": "2026-12-15T20:59:01+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
       "message": "",
-      "found": 7
+      "found": 6
     },
     "사람인": {
       "ok": false,
@@ -29,21 +29,6 @@
   },
   "jobs": [
     {
-      "company": "주식회사 제이더블유트랜스로지스",
-      "title": "[급구] 식품식자재배송/야간근무/주5일제/487만원+a",
-      "location": "서울 강서구 양천로 73 (센터권역)",
-      "shift": "야간",
-      "salary": "공고 확인",
-      "deadline": "2026-12-23",
-      "posted": "2026-12-04",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148532048&listmenucd=SEARCH",
-      "commute": "◎",
-      "first_seen": "2026-12-10T18:31:30+09:00",
-      "new": false
-    },
-    {
       "company": "㈜아스타아이비에스",
       "title": "서울 메트로9호선 차량기지 특수경비대원 모집(조장, 조원)",
       "location": "서울 강서구 개화동로8길 38 (개화동, 9호선차량기지및901) 본관동 1층",
@@ -53,9 +38,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=647ee919bdd61471df0b272d527e3f73",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=cdc80df98222306f9df32ff2635c5c1a",
       "commute": "◎",
-      "first_seen": "2026-12-14T22:58:16+09:00",
+      "first_seen": "2026-12-15T20:59:01+09:00",
       "new": true
     },
     {
@@ -74,21 +59,6 @@
       "new": false
     },
     {
-      "company": "한국산업은행",
-      "title": "한국산업은행 전문직원(보안 및 비상대비) 채용공고",
-      "location": "서울 영등포구 은행로 14 (여의도동, 한국산업은행) 인사부",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2026-12-15",
-      "posted": "2026-12-01",
-      "source": "잡코리아",
-      "type": "보안/경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463594?Oem_Code=C1&logpath=1&stext=%EB%B3%B4%EC%95%88&listno=4&sc=630&traceId=3c43dc03e95812da85e0859fddfcea08",
-      "commute": "○",
-      "first_seen": "2026-12-14T22:58:16+09:00",
-      "new": true
-    },
-    {
       "company": "코가스보안관리",
       "title": "한국가스공사 자회사KOGAS보안관리 특수경비 계약직(3개월)[인천기지]",
       "location": "인천 연수구 인천신항대로 960 (송도동) 한국가스공사 인천기지본부",
@@ -98,9 +68,9 @@
       "posted": "2026-12-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512292?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=647ee919bdd61471df0b272d527e3f73",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512292?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=cdc80df98222306f9df32ff2635c5c1a",
       "commute": "○",
-      "first_seen": "2026-12-14T22:58:16+09:00",
+      "first_seen": "2026-12-15T20:59:01+09:00",
       "new": true
     },
     {
@@ -134,18 +104,33 @@
       "new": false
     },
     {
-      "company": "㈜삼구아이앤씨",
-      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
-      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
-      "shift": "공고 확인",
+      "company": "주원통운(주)",
+      "title": "[1톤] 축협 - 주5일 / 품목 적고 물량 적어 수월함 / 월400만+경비",
+      "location": "경상북도 칠곡군 가산면 관할 구역 내",
+      "shift": "08:00~13:00",
       "salary": "공고 확인",
-      "deadline": "2027-11-08",
-      "posted": "2026-11-09",
-      "source": "잡코리아",
-      "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=647ee919bdd61471df0b272d527e3f73",
+      "deadline": "2026-12-27",
+      "posted": "2026-12-14",
+      "source": "알바천국",
+      "type": "보안/경비",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148710846&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-12-14T22:58:16+09:00",
+      "first_seen": "2026-12-15T20:59:01+09:00",
+      "new": true
+    },
+    {
+      "company": "주원통운(주)",
+      "title": "[1톤] 축협 - 주5일 / 품목 적고 물량 적어 수월함 / 월400만+경비",
+      "location": "경상북도 칠곡군 가산면 관할 구역 내",
+      "shift": "08:00~13:00",
+      "salary": "공고 확인",
+      "deadline": "2026-12-27",
+      "posted": "2026-12-14",
+      "source": "알바천국",
+      "type": "보안/경비",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148710819&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-12-15T20:59:01+09:00",
       "new": true
     },
     {
@@ -158,9 +143,24 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=3c08c9ce8deb9df690d670a734fdcdeb",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=cdc80df98222306f9df32ff2635c5c1a",
       "commute": "○",
-      "first_seen": "2026-12-14T22:58:16+09:00",
+      "first_seen": "2026-12-15T20:59:01+09:00",
+      "new": true
+    },
+    {
+      "company": "㈜삼구아이앤씨",
+      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
+      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2027-11-08",
+      "posted": "2026-11-09",
+      "source": "잡코리아",
+      "type": "특수경비",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=d3b94da5d5cc69756fa2e002763b00d2",
+      "commute": "○",
+      "first_seen": "2026-12-15T20:59:01+09:00",
       "new": true
     },
     {
@@ -173,9 +173,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=647ee919bdd61471df0b272d527e3f73",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=cdc80df98222306f9df32ff2635c5c1a",
       "commute": "○",
-      "first_seen": "2026-12-14T22:58:16+09:00",
+      "first_seen": "2026-12-15T20:59:01+09:00",
       "new": true
     },
     {
@@ -194,21 +194,6 @@
       "new": false
     },
     {
-      "company": "회사명 확인",
-      "title": "한국금융안전(주) 채용정보 : 은행 물류 및 현금 수송 보조원 구함 - 알바천국",
-      "location": "근무지 확인",
-      "shift": "교대",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148415042&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-10T18:31:30+09:00",
-      "new": false
-    },
-    {
       "company": "월드유니텍㈜",
       "title": "인천공항 UPS 화물터미널 특수경비원 채용",
       "location": "인천 중구 공항동로295번길 77-45 (운서동, 항공터미널비) UPS화물터미널",
@@ -218,9 +203,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=3c08c9ce8deb9df690d670a734fdcdeb",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=d3b94da5d5cc69756fa2e002763b00d2",
       "commute": "△",
-      "first_seen": "2026-12-14T22:58:16+09:00",
+      "first_seen": "2026-12-15T20:59:01+09:00",
       "new": true
     }
   ]
