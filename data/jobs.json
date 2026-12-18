@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T18:29:50+09:00",
+  "updated_at": "2026-12-19T02:41:42+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
       "message": "",
-      "found": 7
+      "found": 8
     },
     "사람인": {
       "ok": false,
@@ -38,9 +38,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=fdaca8bda7ef7548a9962e23424c118a",
       "commute": "◎",
-      "first_seen": "2026-12-18T18:29:50+09:00",
+      "first_seen": "2026-12-19T02:41:42+09:00",
       "new": true
     },
     {
@@ -53,9 +53,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=584f3f111272a5fce914ad0df1952309",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=8722dc668b93dc4e6b30205d04de16e3",
       "commute": "◎",
-      "first_seen": "2026-12-18T18:29:50+09:00",
+      "first_seen": "2026-12-19T02:41:42+09:00",
       "new": true
     },
     {
@@ -71,21 +71,6 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040002897&src=etc*search",
       "commute": "◎",
       "first_seen": "2026-12-07T22:14:40+09:00",
-      "new": false
-    },
-    {
-      "company": "맨하탄빌딩관리단",
-      "title": "경비원 구인",
-      "location": "서울특별시 영등포구 서울특별시 영등포구 국제금융로6길 33 (여의도동 맨하탄빌딩)",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2026-12-18",
-      "posted": "2026-12-11",
-      "source": "인크루트",
-      "type": "보안/경비",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001003&src=etc*search",
-      "commute": "○",
-      "first_seen": "2026-12-12T08:22:47+09:00",
       "new": false
     },
     {
@@ -105,17 +90,17 @@
     },
     {
       "company": "㈜삼구아이앤씨",
-      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
-      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
+      "title": "(주)삼구아이앤씨 S-OIL 인천저유소 특수경비대원 모집",
+      "location": "인천광역시 중구 연안부두로 153 (항동7가) 인천저유소",
       "shift": "공고 확인",
       "salary": "공고 확인",
-      "deadline": "2027-11-08",
-      "posted": "2026-11-09",
+      "deadline": "2027-10-29",
+      "posted": "2026-10-30",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=fdaca8bda7ef7548a9962e23424c118a",
       "commute": "○",
-      "first_seen": "2026-12-18T18:29:50+09:00",
+      "first_seen": "2026-12-19T02:41:42+09:00",
       "new": true
     },
     {
@@ -128,9 +113,24 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=584f3f111272a5fce914ad0df1952309",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=fdaca8bda7ef7548a9962e23424c118a",
       "commute": "○",
-      "first_seen": "2026-12-18T18:29:50+09:00",
+      "first_seen": "2026-12-19T02:41:42+09:00",
+      "new": true
+    },
+    {
+      "company": "㈜삼구아이앤씨",
+      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
+      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2027-11-08",
+      "posted": "2026-11-09",
+      "source": "잡코리아",
+      "type": "특수경비",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=8722dc668b93dc4e6b30205d04de16e3",
+      "commute": "○",
+      "first_seen": "2026-12-19T02:41:42+09:00",
       "new": true
     },
     {
@@ -143,9 +143,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=fdaca8bda7ef7548a9962e23424c118a",
       "commute": "○",
-      "first_seen": "2026-12-18T18:29:50+09:00",
+      "first_seen": "2026-12-19T02:41:42+09:00",
       "new": true
     },
     {
@@ -188,9 +188,9 @@
       "posted": "2026-12-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=fdaca8bda7ef7548a9962e23424c118a",
       "commute": "△",
-      "first_seen": "2026-12-18T18:29:50+09:00",
+      "first_seen": "2026-12-19T02:41:42+09:00",
       "new": true
     },
     {
@@ -203,9 +203,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=584f3f111272a5fce914ad0df1952309",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=8722dc668b93dc4e6b30205d04de16e3",
       "commute": "△",
-      "first_seen": "2026-12-18T18:29:50+09:00",
+      "first_seen": "2026-12-19T02:41:42+09:00",
       "new": true
     }
   ]
