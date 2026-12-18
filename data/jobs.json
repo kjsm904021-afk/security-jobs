@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T09:30:55+09:00",
+  "updated_at": "2026-12-18T18:29:50+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
       "message": "",
-      "found": 6
+      "found": 7
     },
     "사람인": {
       "ok": false,
@@ -12,9 +12,9 @@
       "found": 0
     },
     "인크루트": {
-      "ok": true,
+      "ok": false,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 4
+      "found": 0
     },
     "알바천국": {
       "ok": true,
@@ -38,9 +38,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=dac7bde2ebf0b963839c2a5d949b15b6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
       "commute": "◎",
-      "first_seen": "2026-12-18T09:30:55+09:00",
+      "first_seen": "2026-12-18T18:29:50+09:00",
       "new": true
     },
     {
@@ -53,9 +53,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=592bef1c81e96ed8ac27b979236b8d8d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=584f3f111272a5fce914ad0df1952309",
       "commute": "◎",
-      "first_seen": "2026-12-18T09:30:55+09:00",
+      "first_seen": "2026-12-18T18:29:50+09:00",
       "new": true
     },
     {
@@ -113,9 +113,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=dac7bde2ebf0b963839c2a5d949b15b6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
       "commute": "○",
-      "first_seen": "2026-12-18T09:30:55+09:00",
+      "first_seen": "2026-12-18T18:29:50+09:00",
       "new": true
     },
     {
@@ -128,9 +128,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=592bef1c81e96ed8ac27b979236b8d8d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=584f3f111272a5fce914ad0df1952309",
       "commute": "○",
-      "first_seen": "2026-12-18T09:30:55+09:00",
+      "first_seen": "2026-12-18T18:29:50+09:00",
       "new": true
     },
     {
@@ -143,9 +143,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=dac7bde2ebf0b963839c2a5d949b15b6",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
       "commute": "○",
-      "first_seen": "2026-12-18T09:30:55+09:00",
+      "first_seen": "2026-12-18T18:29:50+09:00",
       "new": true
     },
     {
@@ -179,6 +179,21 @@
       "new": true
     },
     {
+      "company": "㈜조은시스템",
+      "title": "[인천공항] 아틀라스(AATS) 특수경비원 채용(경력자 우대)",
+      "location": "인천 영종구 공항로 272 (운서동, 인천공항) 아틀라스(AATS) 정비고",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2027-01-16",
+      "posted": "2026-12-17",
+      "source": "잡코리아",
+      "type": "특수경비",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=1f6dd51f2a78f4560b72f3f1009e8a1d",
+      "commute": "△",
+      "first_seen": "2026-12-18T18:29:50+09:00",
+      "new": true
+    },
+    {
       "company": "월드유니텍㈜",
       "title": "인천공항 UPS 화물터미널 특수경비원 채용",
       "location": "인천 중구 공항동로295번길 77-45 (운서동, 항공터미널비) UPS화물터미널",
@@ -188,9 +203,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=592bef1c81e96ed8ac27b979236b8d8d",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=584f3f111272a5fce914ad0df1952309",
       "commute": "△",
-      "first_seen": "2026-12-18T09:30:55+09:00",
+      "first_seen": "2026-12-18T18:29:50+09:00",
       "new": true
     }
   ]
