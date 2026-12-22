@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22T15:40:10+09:00",
+  "updated_at": "2026-12-23T01:42:54+09:00",
   "source_status": {
     "잡코리아": {
-      "ok": true,
-      "message": "",
-      "found": 7
+      "ok": false,
+      "message": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded w",
+      "found": 0
     },
     "사람인": {
       "ok": false,
-      "message": "",
+      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
       "found": 0
     },
     "인크루트": {
@@ -19,7 +19,7 @@
     "알바천국": {
       "ok": true,
       "message": "",
-      "found": 8
+      "found": 7
     },
     "알바몬": {
       "ok": false,
@@ -71,6 +71,21 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148839076&listmenucd=SEARCH",
       "commute": "◎",
       "first_seen": "2026-12-22T07:36:33+09:00",
+      "new": true
+    },
+    {
+      "company": "(주)플러스테크",
+      "title": "[화전동/격일제 근무] 생산업체 경비원 모집 (경비실o)",
+      "location": "부산 강서구 화전산단5로 81 SHPAC",
+      "shift": "격일",
+      "salary": "공고 확인",
+      "deadline": "공고 확인",
+      "posted": "2026-12-22",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148866758&listmenucd=SEARCH",
+      "commute": "◎",
+      "first_seen": "2026-12-23T01:42:54+09:00",
       "new": true
     },
     {
@@ -177,36 +192,6 @@
       "commute": "○",
       "first_seen": "2026-12-18T09:30:55+09:00",
       "new": false
-    },
-    {
-      "company": "주식회사 세이프원",
-      "title": "홍대 애경타워 보안팀 정규직 / 월 278만원 / 3조 2교대",
-      "location": "서울 마포구 양화로 188 (동교동, 애경타워) 홍대애경타워",
-      "shift": "3조2교대",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-20",
-      "source": "알바천국",
-      "type": "CCTV/통합관제",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148825021&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-21T06:32:47+09:00",
-      "new": true
-    },
-    {
-      "company": "주식회사 캡스텍 경북지점",
-      "title": "엘앤에프 4공장 교대 보안대원 모집합니다.",
-      "location": "대구 달성군 구지면 국가산단대로19길 40 엘앤에프 구지3공장",
-      "shift": "주주야야비비",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-21",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148837921&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-22T07:36:33+09:00",
-      "new": true
     },
     {
       "company": "(주)프로에스콤",
