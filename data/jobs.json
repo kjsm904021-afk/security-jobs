@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22T07:36:33+09:00",
+  "updated_at": "2026-12-22T15:40:10+09:00",
   "source_status": {
     "잡코리아": {
-      "ok": false,
-      "message": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded w",
-      "found": 0
+      "ok": true,
+      "message": "",
+      "found": 7
     },
     "사람인": {
       "ok": false,
-      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
+      "message": "",
       "found": 0
     },
     "인크루트": {
-      "ok": true,
+      "ok": false,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 2
+      "found": 0
     },
     "알바천국": {
       "ok": true,
       "message": "",
-      "found": 10
+      "found": 8
     },
     "알바몬": {
       "ok": false,
@@ -38,9 +38,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=f81a8f8ef6970bee3cd65a1ce6c816d1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=ccc925dab2bff4db20fe376a2b78ce0c",
       "commute": "◎",
-      "first_seen": "2026-12-22T00:06:13+09:00",
+      "first_seen": "2026-12-22T15:40:10+09:00",
       "new": true
     },
     {
@@ -70,36 +70,6 @@
       "type": "특수경비",
       "url": "https://www.alba.co.kr/job/Detail?adid=148839076&listmenucd=SEARCH",
       "commute": "◎",
-      "first_seen": "2026-12-22T07:36:33+09:00",
-      "new": true
-    },
-    {
-      "company": "(주)프로에스콤",
-      "title": "(인천 송도)포스코 R&D센터 교대 보안사원 채용(월 270만원)",
-      "location": "인천 연수구 송도과학로 100 (포스코 글로벌 R&D CENTER)",
-      "shift": "교대",
-      "salary": "공고 확인",
-      "deadline": "2026-12-31",
-      "posted": "2026-12-21",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148843177&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-22T07:36:33+09:00",
-      "new": true
-    },
-    {
-      "company": "(주)프로에스콤",
-      "title": "(인천 송도)포스코 R&D센터 교대 보안사원 채용(월 270만원)",
-      "location": "인천 연수구 송도과학로 100 (포스코 글로벌 R&D CENTER)",
-      "shift": "교대",
-      "salary": "공고 확인",
-      "deadline": "2026-12-31",
-      "posted": "2026-12-21",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148842651&listmenucd=SEARCH",
-      "commute": "○",
       "first_seen": "2026-12-22T07:36:33+09:00",
       "new": true
     },
@@ -143,9 +113,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=f81a8f8ef6970bee3cd65a1ce6c816d1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=ccc925dab2bff4db20fe376a2b78ce0c",
       "commute": "○",
-      "first_seen": "2026-12-22T00:06:13+09:00",
+      "first_seen": "2026-12-22T15:40:10+09:00",
       "new": true
     },
     {
@@ -158,9 +128,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=2626b40c8bd5b29eaba0847ad2d7472c",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=4742c499e5bab253201c843575315699",
       "commute": "○",
-      "first_seen": "2026-12-22T00:06:13+09:00",
+      "first_seen": "2026-12-22T15:40:10+09:00",
       "new": true
     },
     {
@@ -173,9 +143,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=f81a8f8ef6970bee3cd65a1ce6c816d1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=ccc925dab2bff4db20fe376a2b78ce0c",
       "commute": "○",
-      "first_seen": "2026-12-22T00:06:13+09:00",
+      "first_seen": "2026-12-22T15:40:10+09:00",
       "new": true
     },
     {
@@ -225,9 +195,9 @@
     },
     {
       "company": "주식회사 캡스텍 경북지점",
-      "title": "엘앤에프 4공장 주간 보안대원 모집합니다.",
+      "title": "엘앤에프 4공장 교대 보안대원 모집합니다.",
       "location": "대구 달성군 구지면 국가산단대로19길 40 엘앤에프 구지3공장",
-      "shift": "주간",
+      "shift": "주주야야비비",
       "salary": "공고 확인",
       "deadline": "공고 확인",
       "posted": "2026-12-21",
@@ -278,9 +248,9 @@
       "posted": "2026-12-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=f81a8f8ef6970bee3cd65a1ce6c816d1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=ccc925dab2bff4db20fe376a2b78ce0c",
       "commute": "△",
-      "first_seen": "2026-12-22T00:06:13+09:00",
+      "first_seen": "2026-12-22T15:40:10+09:00",
       "new": true
     },
     {
@@ -293,9 +263,9 @@
       "posted": "2026-12-21",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=2626b40c8bd5b29eaba0847ad2d7472c",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=4742c499e5bab253201c843575315699",
       "commute": "△",
-      "first_seen": "2026-12-22T00:06:13+09:00",
+      "first_seen": "2026-12-22T15:40:10+09:00",
       "new": true
     },
     {
@@ -308,9 +278,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=2626b40c8bd5b29eaba0847ad2d7472c",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=4742c499e5bab253201c843575315699",
       "commute": "△",
-      "first_seen": "2026-12-22T00:06:13+09:00",
+      "first_seen": "2026-12-22T15:40:10+09:00",
       "new": true
     }
   ]
