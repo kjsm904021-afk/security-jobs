@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T19:15:12+09:00",
+  "updated_at": "2026-12-25T03:42:19+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
       "message": "",
-      "found": 8
+      "found": 7
     },
     "사람인": {
       "ok": false,
@@ -14,7 +14,7 @@
     "인크루트": {
       "ok": true,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 3
+      "found": 2
     },
     "알바천국": {
       "ok": true,
@@ -38,9 +38,9 @@
       "posted": "2026-12-01",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=bde160a7a351867c41855bc815f0ca06",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464591?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=a5b2bc4492967ba624d326a7c4aab745",
       "commute": "◎",
-      "first_seen": "2026-12-24T19:15:12+09:00",
+      "first_seen": "2026-12-25T03:42:19+09:00",
       "new": true
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148866758&listmenucd=SEARCH",
       "commute": "◎",
       "first_seen": "2026-12-23T01:42:54+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "주원통운(주)",
@@ -86,21 +86,6 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148857087&listmenucd=SEARCH",
       "commute": "○",
       "first_seen": "2026-12-23T08:01:15+09:00",
-      "new": true
-    },
-    {
-      "company": "인천항보안공사",
-      "title": "인천항보안공사 특수경비원(계약직) 채용공고",
-      "location": "인천광역시 중구 인천광역시 중구 서해대로 365 (항동7가)",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2027-01-07",
-      "posted": "2026-12-23",
-      "source": "인크루트",
-      "type": "특수경비",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230001179&src=etc*search",
-      "commute": "○",
-      "first_seen": "2026-12-24T05:38:51+09:00",
       "new": true
     },
     {
@@ -143,9 +128,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=bde160a7a351867c41855bc815f0ca06",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=a5b2bc4492967ba624d326a7c4aab745",
       "commute": "○",
-      "first_seen": "2026-12-24T19:15:12+09:00",
+      "first_seen": "2026-12-25T03:42:19+09:00",
       "new": true
     },
     {
@@ -158,24 +143,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=6c7ccc792055602cf357d9d2580281c1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=d3fad81191d02ddc3142d53ea34f128b",
       "commute": "○",
-      "first_seen": "2026-12-24T19:15:12+09:00",
-      "new": true
-    },
-    {
-      "company": "㈜삼구아이앤씨",
-      "title": "(주)삼구아이앤씨 S-OIL 인천저유소 특수경비대원 모집",
-      "location": "인천광역시 중구 연안부두로 153 (항동7가) 인천저유소",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2027-12-06",
-      "posted": "2026-12-07",
-      "source": "잡코리아",
-      "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=bde160a7a351867c41855bc815f0ca06",
-      "commute": "○",
-      "first_seen": "2026-12-24T19:15:12+09:00",
+      "first_seen": "2026-12-25T03:42:19+09:00",
       "new": true
     },
     {
@@ -248,9 +218,9 @@
       "posted": "2026-12-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=bde160a7a351867c41855bc815f0ca06",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=a5b2bc4492967ba624d326a7c4aab745",
       "commute": "△",
-      "first_seen": "2026-12-24T19:15:12+09:00",
+      "first_seen": "2026-12-25T03:42:19+09:00",
       "new": true
     },
     {
@@ -263,9 +233,9 @@
       "posted": "2026-12-21",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=6c7ccc792055602cf357d9d2580281c1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=d3fad81191d02ddc3142d53ea34f128b",
       "commute": "△",
-      "first_seen": "2026-12-24T19:15:12+09:00",
+      "first_seen": "2026-12-25T03:42:19+09:00",
       "new": true
     },
     {
@@ -278,9 +248,9 @@
       "posted": "2026-12-23",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=bde160a7a351867c41855bc815f0ca06",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=a5b2bc4492967ba624d326a7c4aab745",
       "commute": "△",
-      "first_seen": "2026-12-24T19:15:12+09:00",
+      "first_seen": "2026-12-25T03:42:19+09:00",
       "new": true
     },
     {
@@ -293,9 +263,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=6c7ccc792055602cf357d9d2580281c1",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=d3fad81191d02ddc3142d53ea34f128b",
       "commute": "△",
-      "first_seen": "2026-12-24T19:15:12+09:00",
+      "first_seen": "2026-12-25T03:42:19+09:00",
       "new": true
     }
   ]
