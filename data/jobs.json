@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T05:38:51+09:00",
+  "updated_at": "2026-12-24T10:24:46+09:00",
   "source_status": {
     "잡코리아": {
-      "ok": true,
-      "message": "",
-      "found": 7
+      "ok": false,
+      "message": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded w",
+      "found": 0
     },
     "사람인": {
       "ok": false,
@@ -12,9 +12,9 @@
       "found": 0
     },
     "인크루트": {
-      "ok": true,
+      "ok": false,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 4
+      "found": 0
     },
     "알바천국": {
       "ok": true,
@@ -56,7 +56,7 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148839107&listmenucd=SEARCH",
       "commute": "◎",
       "first_seen": "2026-12-22T07:36:33+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "(주)플러스테크",
@@ -206,7 +206,7 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002492&src=etc*search",
       "commute": "○",
       "first_seen": "2026-12-22T07:36:33+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "듀델코리아",
@@ -236,7 +236,7 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148796054&listmenucd=SEARCH",
       "commute": "△",
       "first_seen": "2026-12-22T07:36:33+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "㈜조은시스템",
