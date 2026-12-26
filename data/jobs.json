@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:41:43+09:00",
+  "updated_at": "2026-12-26T10:07:56+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -98,9 +98,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=8684f2d39c02c115c23caa0180b71aea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=dd8e6b1ac7e39c382a51347d3e97345a",
       "commute": "○",
-      "first_seen": "2026-12-26T03:41:43+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -113,9 +113,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=167c2c5fab9b8a42092d25f0b75da4cb",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=aa58833790bc98ec7a72cd0795721a2b",
       "commute": "○",
-      "first_seen": "2026-12-26T03:41:43+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -128,9 +128,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=8684f2d39c02c115c23caa0180b71aea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=dd8e6b1ac7e39c382a51347d3e97345a",
       "commute": "○",
-      "first_seen": "2026-12-26T03:41:43+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -140,12 +140,12 @@
       "shift": "주간",
       "salary": "공고 확인",
       "deadline": "공고 확인",
-      "posted": "2026-12-24",
+      "posted": "2026-12-25",
       "source": "알바천국",
       "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148897875&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148906404&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-12-25T10:17:37+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -155,12 +155,12 @@
       "shift": "주간",
       "salary": "공고 확인",
       "deadline": "공고 확인",
-      "posted": "2026-12-24",
+      "posted": "2026-12-25",
       "source": "알바천국",
       "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148897872&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148906400&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-12-25T10:17:37+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -185,12 +185,12 @@
       "shift": "주간",
       "salary": "공고 확인",
       "deadline": "공고 확인",
-      "posted": "2026-12-24",
+      "posted": "2026-12-25",
       "source": "알바천국",
       "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148898776&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148906487&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-12-25T10:17:37+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -200,12 +200,12 @@
       "shift": "주간",
       "salary": "공고 확인",
       "deadline": "공고 확인",
-      "posted": "2026-12-24",
+      "posted": "2026-12-25",
       "source": "알바천국",
       "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148898777&listmenucd=SEARCH",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148906488&listmenucd=SEARCH",
       "commute": "○",
-      "first_seen": "2026-12-25T10:17:37+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -278,9 +278,9 @@
       "posted": "2026-12-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=8684f2d39c02c115c23caa0180b71aea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=dd8e6b1ac7e39c382a51347d3e97345a",
       "commute": "△",
-      "first_seen": "2026-12-26T03:41:43+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -293,9 +293,9 @@
       "posted": "2026-12-21",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=167c2c5fab9b8a42092d25f0b75da4cb",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=aa58833790bc98ec7a72cd0795721a2b",
       "commute": "△",
-      "first_seen": "2026-12-26T03:41:43+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -308,9 +308,9 @@
       "posted": "2026-12-23",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=8684f2d39c02c115c23caa0180b71aea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=dd8e6b1ac7e39c382a51347d3e97345a",
       "commute": "△",
-      "first_seen": "2026-12-26T03:41:43+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -323,9 +323,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=167c2c5fab9b8a42092d25f0b75da4cb",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=aa58833790bc98ec7a72cd0795721a2b",
       "commute": "△",
-      "first_seen": "2026-12-26T03:41:43+09:00",
+      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     }
   ]
