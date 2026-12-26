@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:38:53+09:00",
+  "updated_at": "2026-12-27T06:45:50+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -19,7 +19,7 @@
     "알바천국": {
       "ok": true,
       "message": "",
-      "found": 11
+      "found": 6
     },
     "알바몬": {
       "ok": false,
@@ -74,18 +74,18 @@
       "new": true
     },
     {
-      "company": "(주)프로에스콤",
-      "title": "[현대면세점 통합물류센터 / 주간 보안] 여성사용시설 순찰사원 채용",
-      "location": "인천 중구 자유무역로 135 현대면세점 통합물류센터",
-      "shift": "주간",
+      "company": "㈜삼구아이앤씨",
+      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
+      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
+      "shift": "공고 확인",
       "salary": "공고 확인",
-      "deadline": "2027-01-06",
-      "posted": "2026-12-17",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148774621&listmenucd=SEARCH",
+      "deadline": "2027-11-08",
+      "posted": "2026-11-09",
+      "source": "잡코리아",
+      "type": "특수경비",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=128fe2342d8c58c19c6770c05aa6d450",
       "commute": "○",
-      "first_seen": "2026-12-25T19:24:38+09:00",
+      "first_seen": "2026-12-27T06:45:50+09:00",
       "new": true
     },
     {
@@ -98,24 +98,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=cd1eb37db702842f0b07e83cd7fe8ef8",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=078de1b5dcf13f2b99762d24c7a75588",
       "commute": "○",
-      "first_seen": "2026-12-27T02:38:53+09:00",
-      "new": true
-    },
-    {
-      "company": "㈜삼구아이앤씨",
-      "title": "[삼구아이앤씨] 대한송유관공사 고양저유소 특수경비대원 모집 (특수경비 이수증 필수/고양소재)",
-      "location": "경기 고양시 덕양구 중앙로 323 (화전동)",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2027-11-08",
-      "posted": "2026-11-09",
-      "source": "잡코리아",
-      "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=1e7984a468ae29d6fde32dca6a2263cf",
-      "commute": "○",
-      "first_seen": "2026-12-27T02:38:53+09:00",
+      "first_seen": "2026-12-27T06:45:50+09:00",
       "new": true
     },
     {
@@ -128,39 +113,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=cd1eb37db702842f0b07e83cd7fe8ef8",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=128fe2342d8c58c19c6770c05aa6d450",
       "commute": "○",
-      "first_seen": "2026-12-27T02:38:53+09:00",
-      "new": true
-    },
-    {
-      "company": "(주) 프로에스콤",
-      "title": "[경비원신임교육이수자] 중앙일보 보안사원 채용",
-      "location": "서울 마포구 상암산로 48-6 (중앙일보빌딩)",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-25",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148906404&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-26T10:07:56+09:00",
-      "new": true
-    },
-    {
-      "company": "(주) 프로에스콤",
-      "title": "[경비원신임교육이수자] 중앙일보 보안사원 채용",
-      "location": "서울 마포구 상암산로 48-6 (중앙일보빌딩)",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-25",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148906400&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-26T10:07:56+09:00",
+      "first_seen": "2026-12-27T06:45:50+09:00",
       "new": true
     },
     {
@@ -176,21 +131,6 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148859223&listmenucd=SEARCH",
       "commute": "○",
       "first_seen": "2026-12-25T10:17:37+09:00",
-      "new": true
-    },
-    {
-      "company": "(주)프로에스콤",
-      "title": "[경비원신임교육이수자] 중앙일보 보안사원 채용",
-      "location": "서울 마포구 상암산로 48-6 (중앙일보빌딩)",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-25",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148906487&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-26T10:07:56+09:00",
       "new": true
     },
     {
@@ -254,21 +194,6 @@
       "new": false
     },
     {
-      "company": "(주)프로에스콤",
-      "title": "[인천 롯데면세점 통합물류센터 / 당비비/월263만] 보안사원 채용",
-      "location": "인천 중구 공항로 187 롯데면세점 인천공항점",
-      "shift": "공고 확인",
-      "salary": "공고 확인",
-      "deadline": "2027-01-07",
-      "posted": "2026-12-18",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148795700&listmenucd=SEARCH",
-      "commute": "△",
-      "first_seen": "2026-12-25T19:24:38+09:00",
-      "new": true
-    },
-    {
       "company": "㈜조은시스템",
       "title": "[인천공항] 아틀라스(AATS) 특수경비원 채용(경력자 우대)",
       "location": "인천 영종구 공항로 272 (운서동, 인천공항) 아틀라스(AATS) 정비고",
@@ -278,9 +203,9 @@
       "posted": "2026-12-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=cd1eb37db702842f0b07e83cd7fe8ef8",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=128fe2342d8c58c19c6770c05aa6d450",
       "commute": "△",
-      "first_seen": "2026-12-27T02:38:53+09:00",
+      "first_seen": "2026-12-27T06:45:50+09:00",
       "new": true
     },
     {
@@ -293,9 +218,9 @@
       "posted": "2026-12-21",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=1e7984a468ae29d6fde32dca6a2263cf",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573254?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=078de1b5dcf13f2b99762d24c7a75588",
       "commute": "△",
-      "first_seen": "2026-12-27T02:38:53+09:00",
+      "first_seen": "2026-12-27T06:45:50+09:00",
       "new": true
     },
     {
@@ -308,9 +233,9 @@
       "posted": "2026-12-23",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=cd1eb37db702842f0b07e83cd7fe8ef8",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=128fe2342d8c58c19c6770c05aa6d450",
       "commute": "△",
-      "first_seen": "2026-12-27T02:38:53+09:00",
+      "first_seen": "2026-12-27T06:45:50+09:00",
       "new": true
     },
     {
@@ -323,9 +248,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=1e7984a468ae29d6fde32dca6a2263cf",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=078de1b5dcf13f2b99762d24c7a75588",
       "commute": "△",
-      "first_seen": "2026-12-27T02:38:53+09:00",
+      "first_seen": "2026-12-27T06:45:50+09:00",
       "new": true
     }
   ]
