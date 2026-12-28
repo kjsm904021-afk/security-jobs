@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28T10:02:12+09:00",
+  "updated_at": "2026-12-28T20:20:15+09:00",
   "source_status": {
     "잡코리아": {
-      "ok": true,
-      "message": "",
-      "found": 7
+      "ok": false,
+      "message": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded w",
+      "found": 0
     },
     "사람인": {
       "ok": false,
-      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
+      "message": "",
       "found": 0
     },
     "인크루트": {
-      "ok": false,
+      "ok": true,
       "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
-      "found": 0
+      "found": 2
     },
     "알바천국": {
       "ok": true,
       "message": "",
-      "found": 12
+      "found": 11
     },
     "알바몬": {
       "ok": false,
@@ -28,21 +28,6 @@
     }
   },
   "jobs": [
-    {
-      "company": "주식회사 케이제이엠",
-      "title": "케이터링센터 내 특수경비요원 남.여 채용(보안검색 및 차량검문검색)",
-      "location": "부산 강서구 평강로 374 티웨이 부산물류센터",
-      "shift": "교대",
-      "salary": "공고 확인",
-      "deadline": "2027-01-03",
-      "posted": "2026-12-21",
-      "source": "알바천국",
-      "type": "특수경비",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148839107&listmenucd=SEARCH",
-      "commute": "◎",
-      "first_seen": "2026-12-22T07:36:33+09:00",
-      "new": false
-    },
     {
       "company": "(주) 프로에스콤",
       "title": "[신입가능] KT가산 데이터센터 보안사원 채용",
@@ -206,7 +191,7 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148906488&listmenucd=SEARCH",
       "commute": "○",
       "first_seen": "2026-12-26T10:07:56+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "경인그린티에스",
@@ -224,19 +209,19 @@
       "new": false
     },
     {
-      "company": "듀델코리아",
-      "title": "요진보네르카운티 경비반장 및 경비대원 채용 공고",
-      "location": "서울특별시 구로구 서울특별시 구로구 개봉로6길 12-5 401호 (개봉동, KT개봉지점)",
+      "company": "모두서비스",
+      "title": "경비원 모집",
+      "location": "경기도 부천시 경기도 부천시 원미구 부천로198번길 27 204호 (춘의동)",
       "shift": "공고 확인",
       "salary": "공고 확인",
       "deadline": "공고 확인",
-      "posted": "2026-12-17",
+      "posted": "2026-12-21",
       "source": "인크루트",
       "type": "보안/경비",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170001006&src=etc*search",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210004245&src=etc*search",
       "commute": "○",
-      "first_seen": "2026-12-18T09:30:55+09:00",
-      "new": false
+      "first_seen": "2026-12-28T20:20:15+09:00",
+      "new": true
     },
     {
       "company": "(주)프로에스콤",
