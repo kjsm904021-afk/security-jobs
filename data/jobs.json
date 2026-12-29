@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:23:34+09:00",
+  "updated_at": "2026-12-29T15:59:53+09:00",
   "source_status": {
     "잡코리아": {
       "ok": true,
@@ -8,18 +8,18 @@
     },
     "사람인": {
       "ok": false,
-      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
+      "message": "",
       "found": 0
     },
     "인크루트": {
-      "ok": true,
-      "message": "",
-      "found": 3
+      "ok": false,
+      "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
+      "found": 0
     },
     "알바천국": {
       "ok": true,
       "message": "",
-      "found": 5
+      "found": 3
     },
     "알바몬": {
       "ok": false,
@@ -74,36 +74,6 @@
       "new": true
     },
     {
-      "company": "한솔에스앤제이(주)",
-      "title": "강서사업부 호송경비 직원채용합니다.",
-      "location": "서울 양천구 남부순환로88길 5-3 (신정주차빌딩) 1층",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "2027-01-10",
-      "posted": "2026-12-28",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148939698&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-29T07:23:34+09:00",
-      "new": true
-    },
-    {
-      "company": "한솔에스앤제이(주)",
-      "title": "강서사업부 호송경비 직원채용합니다.",
-      "location": "서울 양천구 남부순환로88길 5-3 (신정주차빌딩) 1층",
-      "shift": "주간",
-      "salary": "공고 확인",
-      "deadline": "2027-01-10",
-      "posted": "2026-12-28",
-      "source": "알바천국",
-      "type": "경호",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148939697&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-29T07:23:34+09:00",
-      "new": true
-    },
-    {
       "company": "㈜삼구아이앤씨",
       "title": "(주)삼구아이앤씨 S-OIL 인천저유소 특수경비대원 모집",
       "location": "인천광역시 중구 연안부두로 153 (항동7가) 인천저유소",
@@ -113,9 +83,9 @@
       "posted": "2026-10-30",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=11&sc=630&traceId=1042df59fd4e07694dcec4977afbfe18",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274988?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=12&sc=630&traceId=0ac4bef2c047ce9e7649ff135c6a7cdb",
       "commute": "○",
-      "first_seen": "2026-12-29T07:23:34+09:00",
+      "first_seen": "2026-12-29T15:59:53+09:00",
       "new": true
     },
     {
@@ -128,9 +98,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=3&sc=630&traceId=1042df59fd4e07694dcec4977afbfe18",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=0ac4bef2c047ce9e7649ff135c6a7cdb",
       "commute": "○",
-      "first_seen": "2026-12-29T07:23:34+09:00",
+      "first_seen": "2026-12-29T15:59:53+09:00",
       "new": true
     },
     {
@@ -143,9 +113,9 @@
       "posted": "2026-11-09",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=0d356fc1f1c14deeaecb87d6fd6f598a",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333360?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=6&sc=630&traceId=e2eb668097f5edc7741dfb50bc49c51f",
       "commute": "○",
-      "first_seen": "2026-12-29T07:23:34+09:00",
+      "first_seen": "2026-12-29T15:59:53+09:00",
       "new": true
     },
     {
@@ -158,9 +128,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=9&sc=630&traceId=1042df59fd4e07694dcec4977afbfe18",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492724?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=10&sc=630&traceId=0ac4bef2c047ce9e7649ff135c6a7cdb",
       "commute": "○",
-      "first_seen": "2026-12-29T07:23:34+09:00",
+      "first_seen": "2026-12-29T15:59:53+09:00",
       "new": true
     },
     {
@@ -218,9 +188,9 @@
       "posted": "2026-12-17",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=4&sc=630&traceId=1042df59fd4e07694dcec4977afbfe18",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559320?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=0ac4bef2c047ce9e7649ff135c6a7cdb",
       "commute": "△",
-      "first_seen": "2026-12-29T07:23:34+09:00",
+      "first_seen": "2026-12-29T15:59:53+09:00",
       "new": true
     },
     {
@@ -233,9 +203,9 @@
       "posted": "2026-12-23",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=7&sc=630&traceId=1042df59fd4e07694dcec4977afbfe18",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585690?Oem_Code=C1&logpath=1&stext=%EA%B2%BD%EB%B9%84&listno=8&sc=630&traceId=0ac4bef2c047ce9e7649ff135c6a7cdb",
       "commute": "△",
-      "first_seen": "2026-12-29T07:23:34+09:00",
+      "first_seen": "2026-12-29T15:59:53+09:00",
       "new": true
     },
     {
@@ -248,9 +218,9 @@
       "posted": "2026-12-07",
       "source": "잡코리아",
       "type": "특수경비",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=0d356fc1f1c14deeaecb87d6fd6f598a",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497877?Oem_Code=C1&logpath=1&stext=%ED%8A%B9%EC%88%98%EA%B2%BD%EB%B9%84&listno=5&sc=630&traceId=e2eb668097f5edc7741dfb50bc49c51f",
       "commute": "△",
-      "first_seen": "2026-12-29T07:23:34+09:00",
+      "first_seen": "2026-12-29T15:59:53+09:00",
       "new": true
     }
   ]
