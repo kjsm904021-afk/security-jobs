@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-30T23:18:29+09:00",
+  "updated_at": "2026-12-31T08:49:12+09:00",
   "source_status": {
     "잡코리아": {
-      "ok": true,
-      "message": "",
-      "found": 6
+      "ok": false,
+      "message": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded w",
+      "found": 0
     },
     "사람인": {
       "ok": false,
-      "message": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded wi",
+      "message": "",
       "found": 0
     },
     "인크루트": {
-      "ok": true,
-      "message": "",
-      "found": 4
+      "ok": false,
+      "message": "HTTPSConnectionPool(host='search.incruit.com', port=443): Max retries exceeded w",
+      "found": 0
     },
     "알바천국": {
       "ok": true,
@@ -41,6 +41,21 @@
       "url": "https://www.alba.co.kr/job/Detail?adid=148857087&listmenucd=SEARCH",
       "commute": "○",
       "first_seen": "2026-12-29T07:23:34+09:00",
+      "new": false
+    },
+    {
+      "company": "(주)프로에스콤",
+      "title": "[현대면세점 통합물류센터 / 주간 보안] 여성사용시설 순찰사원 채용",
+      "location": "인천 중구 자유무역로 135 현대면세점 통합물류센터",
+      "shift": "주간",
+      "salary": "공고 확인",
+      "deadline": "2027-01-06",
+      "posted": "2026-12-17",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148775643&listmenucd=SEARCH",
+      "commute": "○",
+      "first_seen": "2026-12-31T08:49:12+09:00",
       "new": true
     },
     {
@@ -116,7 +131,7 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170001006&src=etc*search",
       "commute": "○",
       "first_seen": "2026-12-29T07:23:34+09:00",
-      "new": true
+      "new": false
     },
     {
       "company": "듀델코리아",
@@ -149,36 +164,6 @@
       "new": true
     },
     {
-      "company": "주식회사 제이더블유트랜스로지스",
-      "title": "주3일근무/1톤 /444만원(경비제공)/ 치킨 프랜차이즈 /칠곡~인천7곳",
-      "location": "경북 칠곡군 지천면 칠곡대로 2054-5 .",
-      "shift": "04:00~15:00 / 04:00~15:00",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-29",
-      "source": "알바천국",
-      "type": "보안/경비",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148962087&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-30T08:32:20+09:00",
-      "new": true
-    },
-    {
-      "company": "주식회사 제이더블유트랜스로지스",
-      "title": "주3일근무/1톤 /444만원(경비제공)/ 치킨 프랜차이즈 /칠곡~인천7곳",
-      "location": "경북 칠곡군 지천면 칠곡대로 2054-5 .",
-      "shift": "04:00~15:00 / 04:00~15:00",
-      "salary": "공고 확인",
-      "deadline": "공고 확인",
-      "posted": "2026-12-29",
-      "source": "알바천국",
-      "type": "보안/경비",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148962080&listmenucd=SEARCH",
-      "commute": "○",
-      "first_seen": "2026-12-30T08:32:20+09:00",
-      "new": true
-    },
-    {
       "company": "케이티링스",
       "title": "[여의도] 페어몬트호텔 보안팀 보안대원 채용",
       "location": "서울특별시 금천구 서울특별시 금천구 가산디지털1로 168 B동 809호 케이티링스 (가산동)",
@@ -191,6 +176,21 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003457&src=etc*search",
       "commute": "○",
       "first_seen": "2026-12-30T23:18:29+09:00",
+      "new": true
+    },
+    {
+      "company": "(주)프로에스콤",
+      "title": "[인천 롯데면세점 통합물류센터 / 당비비/월263만] 보안사원 채용",
+      "location": "인천 중구 공항로 187 롯데면세점 인천공항점",
+      "shift": "공고 확인",
+      "salary": "공고 확인",
+      "deadline": "2027-01-07",
+      "posted": "2026-12-18",
+      "source": "알바천국",
+      "type": "경호",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148796054&listmenucd=SEARCH",
+      "commute": "△",
+      "first_seen": "2026-12-31T08:49:12+09:00",
       "new": true
     },
     {
